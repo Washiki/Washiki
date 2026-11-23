@@ -14,7 +14,7 @@ Currently_Listening_to(Mostly):[
 "Joji",
 "Dazegxd",
 "Ginger Root",
-"Sanjay Leela Bhansali",
+"TV Girl",
 ],
 
 fun_fact:`Actin fibres (the ones in your muscles, along with myosin),
