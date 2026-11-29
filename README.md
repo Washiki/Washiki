@@ -12,8 +12,8 @@ Languages: ["C/C++", "Java" , "R", "Js/Ts", "Python", "Rust", "HTML/CSS" ,"Bash/
 Currently_Listening_to(Mostly):[
 "PinkPantheress",
 "Joji",
-"Ginger Root",
 "Dazegxd",
+"Ginger Root",
 "Yameii Online",
 ],
 
