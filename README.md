@@ -12,9 +12,9 @@ Languages: ["C/C++", "Java" , "R", "Js/Ts", "Python", "Rust", "HTML/CSS" ,"Bash/
 Currently_Listening_to(Mostly):[
 "PinkPantheress",
 "Joji",
-"Dazegxd",
-"Ginger Root",
+"TV Girl",
 "Yameii Online",
+"Dazegxd",
 ],
 
 fun_fact:`Actin fibres (the ones in your muscles, along with myosin),
