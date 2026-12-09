@@ -10,11 +10,11 @@ Currently: "Nerding about everything",
 Languages: ["C/C++", "Java" , "R", "Js/Ts", "Python", "Rust", "HTML/CSS" ,"Bash/Scripting"],
 
 Currently_Listening_to(Mostly):[
-"TV Girl",
 "Joji",
-"PinkPantheress",
 "Yameii Online",
-"Vansire",
+"PinkPantheress",
+"TV Girl",
+"Laufey",
 ],
 
 fun_fact:`Actin fibres (the ones in your muscles, along with myosin),
