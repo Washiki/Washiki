@@ -10,10 +10,10 @@ Currently: "Nerding about everything",
 Languages: ["C/C++", "Java" , "R", "Js/Ts", "Python", "Rust", "HTML/CSS" ,"Bash/Scripting"],
 
 Currently_Listening_to(Mostly):[
-"Joji",
-"Yameii Online",
-"PinkPantheress",
 "TV Girl",
+"Yameii Online",
+"Joji",
+"PinkPantheress",
 "Laufey",
 ],
 
