@@ -13,8 +13,8 @@ Currently_Listening_to(Mostly):[
 "Yameii Online",
 "Joji",
 "TV Girl",
-"Lucy Bedroque",
 "PinkPantheress",
+"Lucy Bedroque",
 ],
 
 fun_fact:`Actin fibres (the ones in your muscles, along with myosin),
