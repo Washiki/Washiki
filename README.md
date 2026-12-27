@@ -12,8 +12,8 @@ Languages: ["C/C++", "Java" , "R", "Js/Ts", "Python", "Rust", "HTML/CSS" ,"Bash/
 Currently_Listening_to(Mostly):[
 "Yameii Online",
 "Joji",
-"TV Girl",
 "PinkPantheress",
+"TV Girl",
 "Lucy Bedroque",
 ],
 
