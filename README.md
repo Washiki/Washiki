@@ -11,10 +11,10 @@ Languages: ["C/C++", "Java" , "R", "Js/Ts", "Python", "Rust", "HTML/CSS" ,"Bash/
 
 Currently_Listening_to(Mostly):[
 "Yameii Online",
+"PinkPantheress",
 "Joji",
 "TV Girl",
-"PinkPantheress",
-"Laufey",
+"Lucy Bedroque",
 ],
 
 fun_fact:`Actin fibres (the ones in your muscles, along with myosin),
